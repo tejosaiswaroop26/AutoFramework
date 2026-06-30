@@ -1,0 +1,8 @@
+target/
+*.class
+*.jar
+.idea/
+*.iml
+test-output/
+screenshots/
+.DS_Store
